@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#021c5a">
+  <title>Dasbor Admin | RelasiHukum.com</title>
+  <link rel="icon" type="image/jpeg" href="../public/icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar" id="admin-sidebar" aria-label="Navigasi dasbor">
+      <a class="admin-brand" href="#analisis" aria-label="RelasiHukum.com, dasbor">
+        <img src="../public/icon.jpg" alt="">
+        <span>relasi<span>hukum</span><small>.com</small></span>
+      </a>
+      <div class="sidebar-label">MENU UTAMA</div>
+      <nav class="sidebar-nav">
+        <button class="sidebar-link active" type="button" data-panel="analisis" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17M8 15l3-4 3 2 5-7"/></svg><span>Analisis</span>
+        </button>
+        <button class="sidebar-link" type="button" data-panel="artikel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5Zm3 4h8m-8 4h8m-8 4h5"/></svg><span>Artikel</span>
+        </button>
+        <button class="sidebar-link" type="button" data-panel="regulasi">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v17m-6-14h12M6 6.5 2.8 13h6.4L6 6.5Zm12 0L14.8 13h6.4L18 6.5ZM8 20.5h8"/></svg><span>Regulasi</span>
+        </button>
+        <button class="sidebar-link" type="button" data-panel="draft">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 6 3.5Zm8 0v4h4m-9 4h5m-5 4h5"/></svg><span>Draft Dokumen</span>
+        </button>
+        <button class="sidebar-link" type="button" data-panel="pengaturan">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 0 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3h-.2a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 0 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/></svg><span>Pengaturan</span>
+        </button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>Ruang admin</span><span class="version">v1.0</span></div>
+    </aside>
+    <button class="sidebar-backdrop" type="button" aria-label="Tutup navigasi"></button>
+
+    <main class="admin-main">
+      <header class="topbar">
+        <button class="sidebar-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="admin-sidebar"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Admin</span><span class="breadcrumb-separator">/</span><strong id="current-page">Analisis</strong></div>
+        <div class="admin-profile"><div class="profile-avatar">A</div><div class="profile-copy"><strong>Administrator</strong><span>Pengelola</span></div><span class="profile-chevron">⌄</span></div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="panel active-panel" id="panel-analisis" aria-labelledby="page-heading">
+          <div class="page-intro"><div><div class="eyebrow">RINGKASAN WEBSITE</div><h1 id="page-heading">Analisis</h1><p>Pantau dan kelola konten RelasiHukum.com dari satu tempat.</p></div><div class="date-chip"><span class="date-icon">◷</span><span>Ringkasan saat ini</span></div></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Total Artikel</span><span class="stat-icon blue">▤</span></div><strong>—</strong><small>Data akan tampil di sini</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Regulasi</span><span class="stat-icon violet">§</span></div><strong>—</strong><small>Data akan tampil di sini</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Draft Dokumen</span><span class="stat-icon teal">▧</span></div><strong>—</strong><small>Data akan tampil di sini</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Pesan Masuk</span><span class="stat-icon amber">✉</span></div><strong>—</strong><small>Data akan tampil di sini</small></article>
+          </div>
+          <div class="dashboard-grid">
+            <section class="dashboard-card analytics-card"><div class="card-heading"><div><h2>Aktivitas Konten</h2><p>Ringkasan publikasi terbaru</p></div><button class="period-select" type="button" aria-label="Rentang waktu">7 hari terakhir <span>⌄</span></button></div><div class="empty-chart"><div class="chart-lines"><i></i><i></i><i></i><i></i></div><div class="chart-empty-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17M8 15l3-4 3 2 5-7"/></svg></div><strong>Belum ada data aktivitas</strong><span>Data analisis akan muncul setelah konten tersedia.</span></div></section>
+            <section class="dashboard-card quick-card"><div class="card-heading"><div><h2>Akses cepat</h2><p>Kelola bagian website</p></div></div><div class="quick-links"><button type="button" data-open-panel="artikel"><span class="quick-symbol">＋</span><span><strong>Kelola artikel</strong><small>Buka daftar artikel</small></span><b>›</b></button><button type="button" data-open-panel="regulasi"><span class="quick-symbol">＋</span><span><strong>Kelola regulasi</strong><small>Buka daftar regulasi</small></span><b>›</b></button><button type="button" data-open-panel="draft"><span class="quick-symbol">＋</span><span><strong>Kelola draft dokumen</strong><small>Buka daftar dokumen</small></span><b>›</b></button></div></section>
+          </div>
+        </section>
+
+        <section class="panel module-panel" id="panel-artikel" hidden><div class="page-intro"><div><div class="eyebrow">KONTEN WEBSITE</div><h1>Artikel</h1><p>Kelola artikel yang tampil di halaman publik.</p></div><div class="article-heading-actions"><button class="secondary-action" id="manage-article-tags" type="button">Pengaturan Tag Artikel</button><button class="primary-action" id="add-article-button" type="button">＋ Tambah Artikel</button></div></div><div id="article-status" class="article-status" role="status"></div><div id="article-list" class="article-list"><div class="module-empty"><span class="module-empty-icon">▤</span><h2>Daftar artikel</h2><p>Artikel yang tersedia akan ditampilkan di sini.</p></div></div></section>
+        <section class="panel module-panel" id="panel-regulasi" hidden><div class="page-intro"><div><div class="eyebrow">KONTEN WEBSITE</div><h1>Regulasi</h1><p>Kelola kategori dan dokumen peraturan perundang-undangan.</p></div><div class="article-heading-actions"><button class="secondary-action" id="manage-regulation-tags" type="button">Pengaturan Tag Regulasi</button><button class="primary-action" id="add-regulation-button" type="button">＋ Tambah Regulasi</button></div></div><div id="regulation-status" class="article-status" role="status"></div><div id="regulation-list" class="article-list"><div class="module-empty"><span class="module-empty-icon">§</span><h2>Daftar regulasi</h2><p>Regulasi yang tersedia akan ditampilkan di sini.</p></div></div></section>
+        <section class="panel module-panel" id="panel-draft" hidden><div class="page-intro"><div><div class="eyebrow">KONTEN WEBSITE</div><h1>Draft Dokumen</h1><p>Kelola draft akta notaris dan surat di bawah tangan.</p></div><button class="primary-action" type="button">＋ Tambah Draft</button></div><div class="module-empty"><span class="module-empty-icon">▧</span><h2>Daftar draft dokumen</h2><p>Draft yang tersedia akan ditampilkan di sini.</p></div></section>
+        <section class="panel module-panel" id="panel-pengaturan" hidden><div class="page-intro"><div><div class="eyebrow">PREFERENSI</div><h1>Pengaturan</h1><p>Atur preferensi dan informasi dasbor.</p></div></div><div class="module-empty"><span class="module-empty-icon">⚙</span><h2>Pengaturan website</h2><p>Pengaturan yang tersedia akan ditampilkan di sini.</p></div></section>
+      </div>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="article-modal" hidden>
+    <section class="article-modal" role="dialog" aria-modal="true" aria-labelledby="article-modal-title">
+      <header class="modal-header"><div><div class="eyebrow">KONTEN WEBSITE</div><h2 id="article-modal-title">Tambah Artikel</h2></div><button type="button" class="modal-close" id="close-article-modal" aria-label="Tutup">×</button></header>
+      <form id="article-form">
+        <div class="form-grid">
+          <label class="form-field span-two">Judul<input name="judul" required maxlength="200"></label>
+          <label class="form-field">Penulis<input name="penulis"></label><label class="form-field">Tanggal Publish<input name="tanggalPublish" type="date" required></label>
+          <div class="form-field">Tags <span class="tag-selection-hint">Pilih satu atau beberapa tag</span><div id="article-tag-picker" class="article-tag-picker"></div><select id="article-tag-select" class="article-tag-select" aria-label="Pilih tag artikel"><option value="">Pilih tag…</option><option value="__other__">Other (tambah tag baru)…</option></select><div id="other-tag-entry" class="other-tag-entry" hidden><input id="other-tag-name" type="text" maxlength="60" placeholder="Nama tag baru"><button id="add-other-tag" type="button" class="secondary-action">Tambahkan tag</button></div><span id="other-tag-error" class="inline-field-error" role="alert"></span></div><label class="form-field">Durasi baca (menit)<input name="durasiBaca" type="number" min="1" step="1"></label>
+          <label class="form-field">Referensi<input name="referensi"></label><label class="form-field">Lokasi<input name="lokasi"></label>
+          <label class="form-field span-two">Gambar<input name="gambar" id="article-image" type="file" accept="image/jpeg,image/png,image/gif,image/webp"><small>JPG, PNG, GIF, atau WebP. Maksimal 8 MB.</small></label>
+          <div class="form-field span-two"><span class="field-label">Isi Artikel</span><div class="editor-toolbar" role="toolbar" aria-label="Format isi artikel"><button type="button" data-command="bold"><b>B</b></button><button type="button" data-command="italic"><i>I</i></button><button type="button" data-command="underline"><u>U</u></button><select id="article-format" aria-label="Gaya paragraf"><option value="p">Paragraf</option><option value="h1">Heading 1</option><option value="h2">Heading 2</option><option value="h3">Heading 3</option></select><button type="button" data-command="insertUnorderedList">• Bullets</button><button type="button" data-command="insertOrderedList">1. Numbering</button></div><div id="article-body" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Tulis isi artikel di sini..."></div></div>
+        </div>
+        <div class="modal-error" id="article-form-error" role="alert"></div><footer class="modal-actions"><button class="secondary-action" id="cancel-article" type="button">Batal</button><button class="primary-action" id="save-article" type="submit">Simpan Artikel</button></footer>
+      </form>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="article-preview-modal" hidden>
+    <section class="article-modal preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <header class="modal-header"><div><div class="eyebrow">PREVIEW ARTIKEL</div><h2 id="preview-title"></h2></div><button type="button" class="modal-close" data-close-modal="article-preview-modal" aria-label="Tutup">×</button></header>
+      <div id="preview-content" class="preview-content"></div>
+      <footer class="modal-actions"><button type="button" class="secondary-action" data-close-modal="article-preview-modal">Tutup Preview</button></footer>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="article-delete-modal" hidden>
+    <section class="article-modal confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="delete-title" aria-describedby="delete-description">
+      <div class="confirm-icon" aria-hidden="true">!</div><h2 id="delete-title">Hapus artikel?</h2><p id="delete-description">Artikel ini akan dihapus dari spreadsheet. Tindakan ini tidak dapat dibatalkan.</p><strong id="delete-article-name" class="delete-article-name"></strong>
+      <div class="modal-error" id="delete-error" role="alert"></div><footer class="modal-actions"><button type="button" class="secondary-action" data-close-modal="article-delete-modal">Batal</button><button type="button" class="danger-action" id="confirm-delete-article">Ya, Hapus Artikel</button></footer>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="article-tags-modal" hidden>
+    <section class="article-modal tag-modal" role="dialog" aria-modal="true" aria-labelledby="tag-modal-title">
+      <header class="modal-header"><div><div class="eyebrow">KONTEN WEBSITE</div><h2 id="tag-modal-title">Pengaturan Tag Artikel</h2></div><button type="button" class="modal-close" data-close-modal="article-tags-modal" aria-label="Tutup">×</button></header>
+      <form id="tag-form" class="tag-form"><label class="form-field">Nama Tag<input id="tag-name" name="nama" maxlength="60" placeholder="Contoh: Hukum Bisnis" required></label><input type="hidden" id="tag-id"><button class="primary-action" id="save-tag" type="submit">Tambah Tag</button><button class="secondary-action" id="cancel-tag-edit" type="button" hidden>Batal Edit</button></form>
+      <div class="modal-error" id="tag-error" role="alert"></div><div class="tag-delete-confirm" id="tag-delete-confirm" hidden><span>Hapus tag <strong id="tag-delete-name"></strong>?</span><div><button type="button" class="secondary-action" id="cancel-tag-delete">Batal</button><button type="button" class="danger-action" id="confirm-tag-delete">Hapus</button></div></div><div class="tag-list-heading"><h3>Daftar tag</h3><span id="tag-count"></span></div><div id="tag-list" class="tag-list"></div>
+      <footer class="modal-actions"><button type="button" class="secondary-action" data-close-modal="article-tags-modal">Tutup</button></footer>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="regulation-modal" hidden>
+    <section class="article-modal" role="dialog" aria-modal="true" aria-labelledby="regulation-modal-title">
+      <header class="modal-header"><div><div class="eyebrow">DOKUMEN PERATURAN</div><h2 id="regulation-modal-title">Tambah Regulasi</h2></div><button type="button" class="modal-close" data-close-modal="regulation-modal" aria-label="Tutup">×</button></header>
+      <form id="regulation-form">
+        <label class="form-field">Nama Dokumen (opsional)<input name="nama" maxlength="200" placeholder="Jika kosong, menggunakan nama file PDF"></label>
+        <div class="regulation-form-grid"><label class="form-field">Tanggal Publish<input name="tanggalPublish" id="regulation-publish-date" type="date" required></label><label class="regulation-publish-choice"><input name="statusPublish" id="regulation-publish-status" type="checkbox"> Langsung publish</label></div>
+        <label class="form-field regulation-file-field">File PDF<input id="regulation-pdf" type="file" accept="application/pdf,.pdf" required><small>PDF maksimal 20 MB.</small></label>
+        <div class="form-field regulation-tag-field">Tag Regulasi <span class="tag-selection-hint">Pilih satu atau beberapa tag</span><div id="regulation-tag-picker" class="article-tag-picker"></div></div>
+        <div class="modal-error" id="regulation-form-error" role="alert"></div>
+        <footer class="modal-actions"><button type="button" class="secondary-action" data-close-modal="regulation-modal">Batal</button><button class="primary-action" id="save-regulation" type="submit">Simpan Regulasi</button></footer>
+      </form>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="regulation-tags-modal" hidden>
+    <section class="article-modal tag-modal" role="dialog" aria-modal="true" aria-labelledby="regulation-tag-modal-title">
+      <header class="modal-header"><div><div class="eyebrow">DOKUMEN PERATURAN</div><h2 id="regulation-tag-modal-title">Pengaturan Tag Regulasi</h2></div><button type="button" class="modal-close" data-close-modal="regulation-tags-modal" aria-label="Tutup">×</button></header>
+      <form id="regulation-tag-form" class="tag-form"><label class="form-field">Nama Tag<input id="regulation-tag-name" name="nama" maxlength="60" placeholder="Contoh: Hukum Keluarga" required></label><input type="hidden" id="regulation-tag-id"><button class="primary-action" id="save-regulation-tag" type="submit">Tambah Tag</button><button class="secondary-action" id="cancel-regulation-tag-edit" type="button" hidden>Batal Edit</button></form>
+      <div class="modal-error" id="regulation-tag-error" role="alert"></div><div class="tag-delete-confirm" id="regulation-tag-delete-confirm" hidden><span>Hapus tag <strong id="regulation-tag-delete-name"></strong>?</span><div><button type="button" class="secondary-action" id="cancel-regulation-tag-delete">Batal</button><button type="button" class="danger-action" id="confirm-regulation-tag-delete">Hapus</button></div></div><div class="tag-list-heading"><h3>Daftar tag</h3><span id="regulation-tag-count"></span></div><div id="regulation-tag-list" class="tag-list"></div>
+      <footer class="modal-actions"><button type="button" class="secondary-action" data-close-modal="regulation-tags-modal">Tutup</button></footer>
+    </section>
+  </div>
+</body>
+</html>

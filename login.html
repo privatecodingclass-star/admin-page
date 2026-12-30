@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#021c5a">
+  <title>Login Admin</title>
+  <link rel="icon" type="image/jpeg" href="../public/icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css?v=20261231-login-2">
+  <script src="login.js?v=20261231-login-5" defer></script>
+</head>
+<body>
+  <main class="login-shell">
+    <section class="login-card" aria-labelledby="login-title">
+      <a class="login-brand" href="../public/index.html" aria-label="RelasiHukum.com">
+        <img src="../public/icon.jpg" alt="Logo RelasiHukum">
+      </a>
+      <div class="login-heading">
+        <h1 id="login-title">Masuk ke dashboard</h1>
+      </div>
+      <form id="admin-login-form" novalidate>
+        <label for="admin-username">Username</label>
+        <input id="admin-username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+        <label for="admin-password">Password</label>
+        <div class="password-field">
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+          <button id="toggle-password" class="password-toggle" type="button" aria-label="Tampilkan password" aria-pressed="false">Lihat</button>
+        </div>
+        <p id="login-error" class="login-error" role="alert" aria-live="polite"></p>
+        <button id="login-submit" class="login-submit" type="submit"><span>Masuk</span><span class="login-spinner" aria-hidden="true"></span></button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
